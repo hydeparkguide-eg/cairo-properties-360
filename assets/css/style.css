@@ -406,3 +406,22 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
 @media (prefers-reduced-motion:reduce){
   *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+
+/* ---- mobile fixes (UI/UX review) ---- */
+@media (max-width:860px){
+  .header-cta{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;font-size:13.5px;min-height:44px}
+  .header-cta svg{width:16px;height:16px}
+  .header-inner{gap:8px}
+  .brand-sub{display:none}
+  .brand-name{font-size:.95rem}
+  .menu summary{min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center}
+}
+@media (max-width:640px){
+  .wrap{padding-inline:20px}
+  .hero-grid{padding-block:32px 42px}
+  .hero-actions{gap:10px}
+  .hero-actions .btn{min-height:48px}
+}
+.site-footer .brand-name,.site-footer .brand-name b{color:#fff}
+.site-footer .brand-sub{color:rgba(240,236,226,.72)}
+.signature::before{display:none}
