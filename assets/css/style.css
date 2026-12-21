@@ -425,3 +425,12 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
 .site-footer .brand-name,.site-footer .brand-name b{color:#fff}
 .site-footer .brand-sub{color:rgba(240,236,226,.72)}
 .signature::before{display:none}
+
+/* font-scale pass */
+@media (max-width:860px){
+  .header-cta{font-size:14px}
+}
+@media (max-width:640px){
+  .prose{font-size:1.05rem}
+  .footer-col a{font-size:15px}
+}
