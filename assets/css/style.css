@@ -458,3 +458,12 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
 /* article lead */
 .article-lead{font-size:1.125rem;line-height:1.95;color:#3c4d44;max-width:52rem;margin:0 0 24px}
 @media (max-width:640px){.article-lead{font-size:18px;line-height:1.9}}
+
+/* brand short + footer whatsapp link */
+.bn-short{display:none}
+.fwa{color:#fff;font-size:1rem;text-decoration:underline;text-underline-offset:4px;display:inline-flex;align-items:center;min-height:44px}
+@media (max-width:640px){
+  .bn-full{display:none}
+  .bn-short{display:inline}
+  .brand-name{font-size:1rem;white-space:nowrap}
+}
