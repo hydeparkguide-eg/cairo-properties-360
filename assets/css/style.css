@@ -467,3 +467,9 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
   .bn-short{display:inline}
   .brand-name{font-size:1rem;white-space:nowrap}
 }
+
+/* round4 fixes */
+.toc ol{direction:rtl}
+.toc a::before{display:inline-block}
+.ftel{color:#9fb3a8}
+.brand{padding-block:5px;display:inline-flex;align-items:center}
