@@ -335,7 +335,7 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
   border-inline-start:1.5px solid transparent;
   transition:color .2s ease,border-color .2s ease,background .2s ease;border-radius:0 6px 6px 0;
 }
-.toc a::before{content:counter(toc) ". ";color:var(--gold);font-variant-numeric:tabular-nums}
+.toc a::before{content:counter(toc, arabic-indic) ". ";color:var(--gold);display:inline-block;direction:rtl;unicode-bidi:isolate;margin-inline-end:6px}
 .toc a:hover{color:var(--green-900);background:var(--sand)}
 .toc a.active{color:var(--green-900);border-inline-start-color:var(--gold);background:rgba(180,135,74,.08);font-weight:500}
 
