@@ -441,13 +441,13 @@ figcaption::before{content:"";width:14px;height:1px;background:var(--gold);margi
 .nav a{min-height:44px;display:inline-flex;align-items:center}
 
 /* footer-compact pass */
-.site-footer{padding:44px 0 26px}
-.footer-grid{display:flex;align-items:flex-start;justify-content:space-between;gap:30px;flex-wrap:wrap;margin-bottom:22px}
+.site-footer{padding:34px 0 22px}
+.footer-grid{display:flex;align-items:flex-start;justify-content:space-between;gap:26px;flex-wrap:wrap;margin-bottom:16px}
 .footer-brand{max-width:560px}
 .footer-side{display:flex;flex-direction:column;gap:12px;align-items:flex-start}
 .fbtn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:11px 22px;border-radius:999px;background:#25D366;color:#fff;font-weight:700;font-size:1rem;text-decoration:none}
 .ftel{margin:0;font-size:1rem;color:var(--muted)}
-.ftel b{color:var(--green-900)}
+.ftel b{color:#fff}
 .breadcrumb a{min-height:44px;display:inline-flex;align-items:center}
 .toc a{min-height:44px;display:flex;align-items:center}
 @media (max-width:860px){
